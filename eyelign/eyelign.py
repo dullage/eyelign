@@ -10,7 +10,7 @@ from eyelign_image import EyelignImage
 
 class Eyelign:
     CACHE_FILENAME = ".eyelign"
-    SUPPORTED_INPUT_EXTENSIONS = ("jpg", "jpeg")
+    SUPPORTED_INPUT_EXTENSIONS = ("jpg", "jpeg", "png")
 
     def __init__(
         self,
